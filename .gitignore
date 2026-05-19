@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+
+.env
+.env*.local
+
+.next-dev*.log
+*.log
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
